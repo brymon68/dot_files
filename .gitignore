@@ -6,3 +6,6 @@
 /.aws/
 /.zshrc.local
 /.zsh-workrc
+
+# Nested repos, not dotfiles.
+/workplace/tal/
